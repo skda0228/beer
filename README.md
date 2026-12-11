@@ -7,11 +7,12 @@
 
 | | |
 |---|---|
-| **맥주의 세계** (라거·에일·자연발효 → 14개 스타일 → 세계 브랜드 41곳) | [`world/index.html`](world/index.html) |
-| 한국·일본 계보도 (일본 `#jp` → 한국 `#kr`) | [`genealogy/beer-genealogy.html`](genealogy/beer-genealogy.html) |
+| **맥주의 세계** — 사이트 첫 페이지 (라거·에일·자연발효 → 14개 스타일 → 세계 브랜드 41곳) | [`index.html`](index.html) |
+| 한일 맥주 비교 · 계보도 (일본 `#jp` → 한국 `#kr`), 첫 페이지 오른쪽 위 링크 | [`genealogy/beer-genealogy.html`](genealogy/beer-genealogy.html) |
 | 자세한 설명 | [`genealogy/README.md`](genealogy/README.md) |
 | 수입맥주 원산지 (국내 라이선스 vs 직수입, 2026.11) | [`origin/korea-import-beer.html`](origin/korea-import-beer.html) |
 | 백주 향형 스펙트럼 (장향 → 청향, 24종) | [`baijiu/index.html`](baijiu/index.html) |
+| 맥주 아카이브 (예전 첫 페이지: 계보 요약, 판도, 내려받기) | [`archive.html`](archive.html) |
 
 ## GitHub Pages 켜기 (최초 1회)
 
@@ -30,7 +31,7 @@
 
 ## 맥주의 세계 고치기
 
-내용은 [`world/data.py`](world/data.py)에만 있다. 고친 뒤 `python3 world/build.py`로 `world/index.html`을 다시 만든다.
+내용은 [`world/data.py`](world/data.py)에만 있다. 고친 뒤 `python3 world/build.py`로 사이트 첫 페이지인 루트 `index.html`을 다시 만든다. 루트 `index.html`은 직접 고치지 않는다.
 잔 그림·왕관 배지·차트는 모두 직접 그린 SVG이며, 실제 브랜드 로고 이미지는 쓰지 않는다.
 
 ## 그 밖에

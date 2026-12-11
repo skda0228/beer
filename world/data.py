@@ -1,7 +1,7 @@
 # 맥주의 세계 — 페이지에 들어가는 모든 사실.
 # 브랜드 사실은 2026-12-11에 웹 자료로 대조했다(출처는 SOURCES).
 # 스타일 수치는 BJCP 2021 스타일 가이드라인의 Vital Statistics.
-# 고칠 때는 이 파일만 고치고 `python3 build.py`로 index.html을 다시 만든다.
+# 고칠 때는 이 파일만 고치고 `python3 build.py`로 사이트 첫 페이지(루트 index.html)를 다시 만든다.
 
 FAMILIES = [
     dict(id='lager', no='01', name='라거', en='LAGER', color='#2B5C9E', soft='#E8EFF9',
@@ -50,7 +50,7 @@ STYLES = [
        taste='가볍고 차갑다. 향은 약하고 갈증을 씻는 청량감',
        origin='필스너를 더 가볍게, 더 많이 마시도록 다듬은 스타일. 세계에서 가장 많이 팔리는 맥주들이 여기 모여 있다. '
               '한국의 카스·테라, 일본의 아사히 수퍼드라이·기린 이치방도 이 갈래다.',
-       link=('../genealogy/beer-genealogy.html', '한국·일본 라거의 계보는 계보도에서 →'),
+       link=('genealogy/beer-genealogy.html', '한국·일본 라거의 계보는 계보도에서 →'),
        brands=['heineken','carlsberg','budweiser','corona','stella','tsingtao','snow','asahi','singha','sanmiguel']),
   dict(id='amber', fam='lager', name='앰버 라거', en='Vienna Lager · Märzen', bjcp='6A · 7A', glass='mug',
        srm=(8,17), ibu=(18,30), abv=(4.7,6.3),
@@ -159,7 +159,7 @@ BRANDS = {
  'asahi': dict(ko='아사히 수퍼드라이', orig='Asahi Super Dry', mono='As', c='#7D8B97', year='1987', place='일본 · 도쿄',
    owner='아사히 그룹', products=['Asahi Super Dry'],
    fact='단맛을 덜어낸 ‘가라쿠치(辛口)’로 드라이 맥주 붐을 일으켜 아사히가 기린을 앞지르는 계기가 됐다.',
-   link=('../genealogy/beer-genealogy.html#jp','일본 계보도')),
+   link=('genealogy/beer-genealogy.html#jp','일본 계보도')),
  'singha': dict(ko='싱하', orig='Singha', mono='Si', c='#A8811C', year='1933', place='태국 · 방콕',
    owner='분럿 브루어리 (가족 기업)', products=['Singha','Leo'],
    fact='1933년 세워진 태국 최초의 양조장이 만든다. 첫 병맥주는 1934년에 나왔다.'),
@@ -199,7 +199,7 @@ BRANDS = {
  'k1664': dict(ko='크로넨버그 1664', orig='Kronenbourg 1664', mono='1664', c='#1D5FA7', year='1664', place='프랑스 · 스트라스부르',
    owner='칼스버그 그룹 (2008~)', products=['1664 Blanc','1664'],
    fact='이름의 1664는 창업 연도 그대로다. 한국에서는 하이트진로가 2013년부터 1664 블랑을 팔고 있다.',
-   link=('../origin/korea-import-beer.html','수입맥주 원산지')),
+   link=('origin/korea-import-beer.html','수입맥주 원산지')),
  'bass': dict(ko='바스', orig='Bass', mono='Ba', c='#B0222B', year='1777', place='영국 · 버턴어폰트렌트',
    owner='AB InBev (양조는 마스턴스 위탁)', products=['Draught Bass','Bass Pale Ale'],
    fact='빨간 삼각형이 1876년 영국 상표 제1호로 등록됐다. 마네의 그림 ‘폴리베르제르의 술집’에도 이 병이 그려져 있다.'),
