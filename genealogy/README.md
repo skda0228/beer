@@ -7,9 +7,8 @@ Google Drive 「주류학개론 / 맥주」 폴더의 자료를 근거로 그린
 
 | 파일 | 내용 |
 |---|---|
-| **`beer-genealogy.html`** | **일본 → 한국 통합 페이지** (두 인포그래픽 + 사이를 잇는 해설) |
-| `jp-infographic.html` | 일본 인포그래픽 단독 (대표 제품 · 맛의 결 · 점유율 포함) |
-| `kr-infographic.html` | 한국 인포그래픽 단독 |
+| **`beer-genealogy.html`** | **일본 → 한국 통합 페이지** (두 인포그래픽 + 사이를 잇는 해설). 일본은 `#jp`, 한국은 `#kr` |
+| `jp-infographic.html` · `kr-infographic.html` | 예전 단독 페이지 주소. 지금은 통합 페이지의 `#jp`·`#kr`로 넘겨 준다 |
 | `png/일본_한국_맥주_계보_통합.png` | 통합 페이지 전체 2× 래스터 |
 | `일본_맥주_계보_인포그래픽.svg` | 일본 계보도 단독 벡터 |
 | `한국_맥주_계보_인포그래픽.svg` | 한국 계보도 단독 벡터 |
@@ -63,14 +62,16 @@ Drive의 `일본 맥주 산업 150년 역사1.png`(NotebookLM 생성)와 대조�
 ## 재생성
 
 ```bash
-python3 mkig.py jp-infographic.html 일본_맥주_계보_인포그래픽.svg
-python3 mkig.py kr-infographic.html 한국_맥주_계보_인포그래픽.svg
+python3 mkig.py beer-genealogy.html 일본_맥주_계보_인포그래픽.svg 0   # 페이지의 첫 번째 계보도
+python3 mkig.py beer-genealogy.html 한국_맥주_계보_인포그래픽.svg 1   # 두 번째 계보도
 node export.mjs          # 2× PNG 세 장 (Playwright/patchright + 번들 Chromium)
 ```
 
-HTML을 고치면 SVG와 PNG를 함께 재생성해야 한다 — 세 형식이 같은 소스에서 나온다.
-`beer-genealogy.html`은 두 인포그래픽의 `<svg>`를 그대로 품고 있으므로, 낱장을 고치면
-통합본의 해당 `<svg>` 블록도 교체해야 한다.
+계보도의 원본은 이제 `beer-genealogy.html` 한 곳뿐이다. 이 파일을 고친 뒤 위 명령으로 SVG와 PNG를 다시 만든다.
+예전에는 단독 페이지와 통합본이 같은 `<svg>`를 각각 들고 있어 두 곳을 함께 고쳐야 했고,
+실제로 산토리 점선 설명 문장이 양쪽 모두 중간에 끊긴 채 남아 있었다(통합 때 바로잡음).
+
+`png/일본_한국_맥주_계보_통합.png`는 통합 페이지에 목차와 숫자 카드가 더해지기 전의 캡처다. 계보 그림 자체는 같다.
 
 `한국_수제맥주_흥망_2013-2023.svg`는 예외다 — 출처였던 초판 페이지를 삭제해 재생성 경로가 없다.
 고칠 일이 생기면 SVG를 직접 편집하거나 새로 그린다.
