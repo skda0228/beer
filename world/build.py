@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """맥주의 세계 페이지 생성기.
 
-    python3 build.py        # data.py → ../index.html (사이트 첫 페이지)
+    python3 build.py        # data.py → index.html
 
 내용은 data.py, 화면은 이 파일. 잔·배지·차트는 모두 직접 그린 SVG이며
 실제 브랜드 로고 이미지는 쓰지 않는다.
@@ -486,7 +486,7 @@ header.phero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:
 .guide p{margin:6px 0 0;font-size:.88rem;color:var(--ink-2)}
 .src{columns:2;font-size:.84rem;color:var(--ink-2);padding-left:18px;margin:14px 0 0}
 .src a{text-decoration-color:var(--rule)}
-.pager{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:56px}
+.pager{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:56px}
 .pager a{display:block;padding:18px 20px;border-radius:14px;background:#fff;border:1px solid var(--rule);text-decoration:none}
 .pager a:hover{border-color:var(--ink-3)}
 .pager small{display:block;font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:.14em;color:var(--ink-3)}
@@ -497,7 +497,6 @@ header.phero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:
   .sb-nav{display:none}
 }
 @media (max-width:1000px){
-  .pager{grid-template-columns:1fr 1fr}
   header.phero{grid-template-columns:1fr}
   .fcards,.kj{grid-template-columns:1fr}
   .st-head{display:flex;flex-wrap:wrap;gap:18px}
@@ -532,10 +531,9 @@ header.phero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:
 }
 '''
 
-NAV = ('<a href="origin/korea-import-beer.html">수입맥주 원산지</a>'
-       '<a href="baijiu/index.html">백주</a>'
-       '<a href="archive.html">맥주 아카이브</a>')
-CMP = '<a class="sb-cmp" href="genealogy/beer-genealogy.html">한일 맥주 비교 <span aria-hidden="true">→</span></a>'
+NAV = ('<a href="../index.html">맥주 계보 아카이브</a>'
+       '<a href="../origin/korea-import-beer.html">수입맥주 원산지</a>')
+CMP = '<a class="sb-cmp" href="../genealogy/beer-genealogy.html">한일 맥주 비교 <span aria-hidden="true">→</span></a>'
 
 
 def share_bar(items):
@@ -568,13 +566,14 @@ def page():
 <body id="top">
 <!-- 이 파일은 build.py가 만든다. 내용은 data.py에서 고친다. -->
 <div class="sitebar"><div class="sitebar-in">
-  <a class="sb-home" href="index.html"><i></i>SK YOPPARATTE LAB</a>
+  <a class="sb-home" href="../index.html"><i></i>SK YOPPARATTE LAB</a>
   <div class="sb-right"><nav class="sb-nav" aria-label="바로가기">{NAV}</nav>{CMP}</div>
 </div></div>
 <div class="wrap">
 
 <header class="phero">
   <div>
+    <a class="homebtn" href="../index.html">← 맥주 계보 아카이브로 돌아가기</a>
     <p class="ph-kicker">주류학개론 · 맥주 · 2026.12 기준</p>
     <h1>한 잔으로 읽는<br><em>맥주의 세계</em></h1>
     <p class="sub">맥주는 효모가 어디서, 몇 도에서 일하느냐로 <b>라거</b>·<b>에일</b>·<b>자연발효</b> 세 갈래로 나뉜다.
@@ -635,11 +634,11 @@ def page():
   <div class="sec-h"><span class="no">04</span><h2>한국·일본 맥주는 계보도에서</h2></div>
   <p class="sec-lead">한국과 일본의 대표 맥주는 대부분 <a href="#palelager">페일 라거</a>다. 두 나라의 회사가 어떻게 갈라지고 합쳐졌는지는 계보도에 따로 정리해 두었다.</p>
   <div class="kj">
-    <a class="kjc" href="genealogy/beer-genealogy.html#jp"><span class="k">JAPAN · 150년</span><h3>일본 맥주 계보</h3>
+    <a class="kjc" href="../genealogy/beer-genealogy.html#jp"><span class="k">JAPAN · 150년</span><h3>일본 맥주 계보</h3>
       <p>기린·삿포로·아사히·산토리·오리온. 1870년 요코하마의 스프링 밸리 브루어리부터 오늘의 4강 체제까지.</p>{jp}<span class="go">일본 계보도 보기 →</span></a>
-    <a class="kjc" href="genealogy/beer-genealogy.html#kr"><span class="k">KOREA · 90년</span><h3>한국 맥주 계보</h3>
+    <a class="kjc" href="../genealogy/beer-genealogy.html#kr"><span class="k">KOREA · 90년</span><h3>한국 맥주 계보</h3>
       <p>1933년 일본의 두 맥주 자본이 세운 조선맥주(오늘의 하이트진로)와 소화기린맥주(오늘의 OB맥주), 그리고 롯데.</p>{kr}<span class="go">한국 계보도 보기 →</span></a>
-    <a class="kjc" href="origin/korea-import-beer.html"><span class="k">IMPORT</span><h3>수입맥주 원산지</h3>
+    <a class="kjc" href="../origin/korea-import-beer.html"><span class="k">IMPORT</span><h3>수입맥주 원산지</h3>
       <p>매대의 수입맥주가 실제로 어느 나라 공장에서 만들어지는지 브랜드별로 따져 봤다.</p><span class="go">수입맥주 원산지 보기 →</span></a>
   </div>
   <p class="note">점유율 막대는 계보도 페이지에 적힌 수치를 그대로 옮겼다.</p>
@@ -657,10 +656,9 @@ def page():
 </section>
 
 <nav class="pager" aria-label="다른 페이지">
-  <a href="genealogy/beer-genealogy.html"><small>JAPAN · KOREA</small><b>한일 맥주 비교 · 계보도</b></a>
-  <a href="origin/korea-import-beer.html"><small>ORIGIN</small><b>수입맥주 원산지</b></a>
-  <a href="baijiu/index.html"><small>BAIJIU</small><b>백주 향형 스펙트럼</b></a>
-  <a href="archive.html"><small>ARCHIVE</small><b>맥주 아카이브 · 내려받기</b></a>
+  <a href="../index.html"><small>ARCHIVE</small><b>← 맥주 계보 아카이브</b></a>
+  <a href="../genealogy/beer-genealogy.html"><small>JAPAN · KOREA</small><b>한일 맥주 비교 · 계보도</b></a>
+  <a href="../origin/korea-import-beer.html"><small>ORIGIN</small><b>수입맥주 원산지</b></a>
 </nav>
 
 <footer class="sitefoot">
@@ -674,6 +672,6 @@ def page():
 
 
 if __name__ == '__main__':
-    with open(os.path.join(HERE, '..', 'index.html'), 'w', encoding='utf-8') as f:
+    with open(os.path.join(HERE, 'index.html'), 'w', encoding='utf-8') as f:
         f.write(page())
-    print('wrote index.html (site root)')
+    print('wrote world/index.html')
