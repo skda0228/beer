@@ -118,7 +118,17 @@
   .ph-facts dd{margin:8px 0 0;font-size:.86rem;line-height:1.5;color:var(--ink-2);text-wrap:pretty}
   .ph-facts dd b{color:var(--ink)}
   figure{border-radius:14px}
-  .pager{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+  .pager{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px}
+  .dl{margin-top:48px}
+  .dl h2{margin:0 0 6px;font-family:var(--serif);font-weight:900;font-size:1.5rem;letter-spacing:-.02em}
+  .dl p{margin:0 0 14px;font-size:.88rem;color:var(--ink-2)}
+  .dl-files{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .dl-files a{display:flex;align-items:center;gap:14px;padding:14px 16px;background:#fff;border:1px solid var(--rule);border-radius:12px;text-decoration:none;color:var(--ink)}
+  .dl-files a:hover,.dl-files a:focus-visible{border-color:var(--ink);outline:none}
+  .dl-files .ext{flex:none;font-family:var(--mono);font-size:.72rem;font-weight:800;letter-spacing:.08em;color:#fff;background:var(--ink);border-radius:6px;padding:6px 8px}
+  .dl-files b{display:block;font-size:.98rem}
+  .dl-files small{display:block;font-size:.8rem;color:var(--ink-3)}
+  @media (max-width:640px){ .dl-files{grid-template-columns:1fr} }
   .pg{display:block;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--rule);border-radius:14px;padding:18px 20px 20px;
     transition:transform .16s ease,border-color .16s ease}
   .pg:hover,.pg:focus-visible{border-color:var(--ink);transform:translateY(-2px);outline:none}
@@ -170,7 +180,7 @@
 
 <div class="sitebar"><div class="sitebar-in">
   <a class="sb-home" href="../index.html"><i></i>SK YOPPARATTE LAB</a>
-  <nav class="sb-nav" aria-label="바로가기"><a href="../index.html">← 맥주의 세계</a><a href="../archive.html">맥주 계보 아카이브</a><a href="beer-genealogy.html" aria-current="page">한일 맥주 계보도</a><a href="beer-genealogy.html#jp">일본</a><a href="beer-genealogy.html#kr">한국</a><a href="../origin/korea-import-beer.html">수입맥주 원산지</a></nav>
+  <nav class="sb-nav" aria-label="바로가기"><a href="../index.html">← 맥주의 세계</a><a href="beer-genealogy.html" aria-current="page">한일 맥주 계보도</a><a href="beer-genealogy.html#jp">일본</a><a href="beer-genealogy.html#kr">한국</a><a href="../origin/korea-import-beer.html">수입맥주 원산지</a></nav>
 </div></div>
 <div class="wrap">
 <header class="phero">
@@ -191,7 +201,7 @@
   <a href="#jp" style="--c:var(--kirin)"><span>01 · JAPAN</span>일본 150년</a>
   <a href="#link1933" style="--c:var(--amber)"><span>1933 · 연결</span>두 나라를 잇는 선</a>
   <a href="#kr" style="--c:var(--hite)"><span>02 · KOREA</span>한국 90년</a>
-  <a href="../archive.html" style="--c:var(--ink)"><span>ARCHIVE</span>← 맥주 계보 아카이브</a>
+  <a href="#dl" style="--c:var(--ink)"><span>DOWNLOAD</span>그림 내려받기</a>
 </nav>
 
 <section class="s-jp" id="jp">
@@ -740,9 +750,16 @@
 </figcaption>
   </figure>
 </section>
+<section class="dl" id="dl">
+  <h2>그림 내려받기</h2>
+  <p>그림 파일에는 제작처 표기가 들어 있다. 아이콘과 제품 그림은 브랜드 로고가 아닌 자체 제작이다.</p>
+  <div class="dl-files">
+    <a href="png/일본_한국_맥주_계보_통합.png" download><span class="ext">PNG</span><span><b>일본·한국 맥주 계보도</b><small>이 페이지의 계보 그림 전체 · 2×</small></span></a>
+    <a href="한국_수제맥주_흥망_2013-2023.svg" download><span class="ext">SVG</span><span><b>한국 수제맥주 흥망</b><small>2013–2023 시장 규모 · 벡터</small></span></a>
+  </div>
+</section>
 <nav class="pager" aria-label="다른 페이지">
-  <a class="pg" href="../index.html"><span>돌아가기</span><b>← 맥주의 세계</b></a>
-  <a class="pg" href="../archive.html"><span>계보도 · 판도 · 내려받기</span><b>맥주 계보 아카이브</b></a>
+  <a class="pg" href="../index.html"><span>첫 화면</span><b>맥주의 세계</b></a>
   <a class="pg" href="../origin/korea-import-beer.html"><span>2026.11 기준</span><b>수입맥주 원산지</b></a>
 </nav>
 <footer class="sitefoot">

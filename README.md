@@ -1,4 +1,4 @@
-# 맥주의 세계 · 맥주 계보 아카이브
+# 맥주의 세계
 
 첫 화면이자 중심은 **맥주의 세계**다. 라거·에일·자연발효 세 갈래와 14개 스타일, 세계 브랜드 41곳을 보여 주고,
 나머지 페이지는 모두 여기서 연결된다. 오른쪽 위 **한일 맥주 비교** 버튼은 한일 맥주 계보도로 간다.
@@ -8,8 +8,7 @@
 | | |
 |---|---|
 | **맥주의 세계** — 사이트 첫 화면이자 중심 페이지 (라거·에일·자연발효 → 14개 스타일 → 세계 브랜드 41곳) | [`index.html`](index.html) |
-| 맥주 계보 아카이브 — 맥주의 세계에서 연결 | [`archive.html`](archive.html) |
-| 한일 맥주 계보도 (일본 `#jp` → 한국 `#kr`) — 유일한 한일 비교 페이지, 아카이브에 딸린 위성 | [`genealogy/beer-genealogy.html`](genealogy/beer-genealogy.html) |
+| 한일 맥주 계보도 (일본 `#jp` → 한국 `#kr`) — 유일한 한일 비교 페이지, 그림 내려받기 포함 | [`genealogy/beer-genealogy.html`](genealogy/beer-genealogy.html) |
 | 자세한 설명 | [`genealogy/README.md`](genealogy/README.md) |
 | 수입맥주 원산지 (국내 라이선스 vs 직수입, 2026.11) | [`origin/korea-import-beer.html`](origin/korea-import-beer.html) |
 
@@ -30,7 +29,7 @@
 ## 맥주의 세계 고치기
 
 내용은 [`world/data.py`](world/data.py)에만 있다. 고친 뒤 `python3 world/build.py`로 루트 `index.html`을 다시 만든다. 루트 `index.html`은 직접 고치지 않는다.
-`world/index.html`은 예전 주소를 위해 첫 화면으로 넘겨 주는 안내 파일일 뿐이다.
+`world/index.html`과 `archive.html`은 예전 주소를 위해 첫 화면으로 넘겨 주는 안내 파일일 뿐이다. 맥주 계보 아카이브 페이지는 다른 페이지와 내용이 겹쳐 2026.12에 없앴고, 내려받기만 한일 맥주 계보도로 옮겼다.
 잔 그림·왕관 배지·차트는 모두 직접 그린 SVG이며, 실제 브랜드 로고 이미지는 쓰지 않는다.
 
 ## 그 밖에
