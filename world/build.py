@@ -467,7 +467,7 @@ header.phero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:
 .g-brands{margin:3px 0 0;font-size:.82rem;color:var(--ink-2)}
 .note{font-size:.82rem;color:var(--ink-3);margin:10px 4px 0}
 /* korea japan */
-.kj{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.kj{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
 .kjc{display:flex;flex-direction:column;background:#fff;border:1px solid var(--rule);border-radius:18px;padding:20px;text-decoration:none;transition:transform .15s}
 .kjc:hover{transform:translateY(-2px);border-color:var(--ink-3)}
 .kjc .k{font-family:var(--mono);font-size:.74rem;font-weight:700;letter-spacing:.14em;color:var(--ink-3)}
@@ -486,7 +486,7 @@ header.phero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:
 .guide p{margin:6px 0 0;font-size:.88rem;color:var(--ink-2)}
 .src{columns:2;font-size:.84rem;color:var(--ink-2);padding-left:18px;margin:14px 0 0}
 .src a{text-decoration-color:var(--rule)}
-.pager{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:56px}
+.pager{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:56px}
 .pager a{display:block;padding:18px 20px;border-radius:14px;background:#fff;border:1px solid var(--rule);text-decoration:none}
 .pager a:hover{border-color:var(--ink-3)}
 .pager small{display:block;font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:.14em;color:var(--ink-3)}
@@ -531,7 +531,7 @@ header.phero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:
 }
 '''
 
-NAV = ('<a href="archive.html">맥주 계보 아카이브</a>'
+NAV = ('<a href="genealogy/beer-genealogy.html">한일 맥주 계보도</a>'
        '<a href="origin/korea-import-beer.html">수입맥주 원산지</a>')
 CMP = '<a class="sb-cmp" href="genealogy/beer-genealogy.html">한일 맥주 비교 <span aria-hidden="true">→</span></a>'
 
@@ -639,8 +639,6 @@ def page():
       <p>1933년 일본의 두 맥주 자본이 세운 조선맥주(오늘의 하이트진로)와 소화기린맥주(오늘의 OB맥주), 그리고 롯데.</p>{kr}<span class="go">한국 계보도 보기 →</span></a>
     <a class="kjc" href="origin/korea-import-beer.html"><span class="k">IMPORT</span><h3>수입맥주 원산지</h3>
       <p>매대의 수입맥주가 실제로 어느 나라 공장에서 만들어지는지 브랜드별로 따져 봤다.</p><span class="go">수입맥주 원산지 보기 →</span></a>
-    <a class="kjc" href="archive.html"><span class="k">ARCHIVE</span><h3>맥주 계보 아카이브</h3>
-      <p>계보도, 한일 맥주 판도, 내려받을 수 있는 그림 파일을 한곳에 모아 둔 자료실.</p><span class="go">맥주 계보 아카이브 보기 →</span></a>
   </div>
   <p class="note">점유율 막대는 계보도 페이지에 적힌 수치를 그대로 옮겼다.</p>
 </section>
@@ -657,7 +655,6 @@ def page():
 </section>
 
 <nav class="pager" aria-label="다른 페이지">
-  <a href="archive.html"><small>ARCHIVE</small><b>맥주 계보 아카이브</b></a>
   <a href="genealogy/beer-genealogy.html"><small>JAPAN · KOREA</small><b>한일 맥주 비교 · 계보도</b></a>
   <a href="origin/korea-import-beer.html"><small>ORIGIN</small><b>수입맥주 원산지</b></a>
 </nav>
