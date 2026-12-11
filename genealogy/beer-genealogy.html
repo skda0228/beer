@@ -151,11 +151,26 @@
   .br-cut{font-size:.85rem;font-weight:600;color:var(--amber-ink)}
   @media (max-width:900px){ .bridge{grid-template-columns:1fr;padding:22px 18px} }
   @media (max-width:560px){ .br-row{grid-template-columns:1fr} .arr::after{display:none} }
+
+  /* ── 통합본: 페이지 안 목차와 섹션 숫자 카드 (낱장 페이지를 합치며 추가) ── */
+  html{scroll-behavior:smooth}
+  section[id],.bridge[id]{scroll-margin-top:72px}
+  .toc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:6px 0 0}
+  .toc a{display:block;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--rule);border-top:5px solid var(--c);
+    border-radius:12px;padding:12px 16px 14px;font-family:var(--serif);font-weight:900;font-size:1.08rem;letter-spacing:-.02em;
+    transition:transform .16s ease,border-color .16s ease}
+  .toc a:hover,.toc a:focus-visible{transform:translateY(-2px);border-color:var(--ink);border-top-color:var(--c);outline:none}
+  .toc span{display:block;font-family:var(--mono);font-size:.7rem;font-weight:700;letter-spacing:.1em;color:var(--ink-3);margin-bottom:3px}
+  .sec-facts{grid-template-columns:repeat(4,minmax(0,1fr));margin:0 0 20px}
+  .sec-facts div:nth-child(n){border-top:0;border-left:1px solid var(--amber-line)}
+  .sec-facts div:first-child{border-left:0}
+  @media (max-width:900px){ .toc{grid-template-columns:1fr 1fr} .sec-facts{grid-template-columns:1fr 1fr}
+    .sec-facts div:nth-child(n+3){border-top:1px solid var(--amber-line)} .sec-facts div:nth-child(3){border-left:0} }
 </style>
 
 <div class="sitebar"><div class="sitebar-in">
   <a class="sb-home" href="../index.html"><i></i>SK YOPPARATTE LAB</a>
-  <nav class="sb-nav" aria-label="바로가기"><a href="beer-genealogy.html" aria-current="page">통합 계보도</a><a href="../origin/korea-import-beer.html">수입맥주 원산지</a><a href="../baijiu/index.html">백주</a><a href="jp-infographic.html">일본</a><a href="kr-infographic.html">한국</a></nav>
+  <nav class="sb-nav" aria-label="바로가기"><a href="../world/index.html">맥주의 세계</a><a href="beer-genealogy.html" aria-current="page">계보도</a><a href="beer-genealogy.html#jp">일본</a><a href="beer-genealogy.html#kr">한국</a><a href="../origin/korea-import-beer.html">수입맥주 원산지</a><a href="../baijiu/index.html">백주</a></nav>
 </div></div>
 <div class="wrap">
 <header class="phero">
@@ -172,11 +187,24 @@
   </dl>
 </header>
 
-<section class="s-jp">
+<nav class="toc" aria-label="이 페이지에서">
+  <a href="#jp" style="--c:var(--kirin)"><span>01 · JAPAN</span>일본 150년</a>
+  <a href="#link1933" style="--c:var(--amber)"><span>1933 · 연결</span>두 나라를 잇는 선</a>
+  <a href="#kr" style="--c:var(--hite)"><span>02 · KOREA</span>한국 90년</a>
+  <a href="../world/index.html" style="--c:var(--ink)"><span>WORLD</span>맥주의 세계</a>
+</nav>
+
+<section class="s-jp" id="jp">
   <div class="mark"><span class="no">01</span><span class="tag">JAPAN · 1870–2026</span></div>
   <h2>일본 맥주 150년 — 통합과 분리</h2>
   <p class="lead">여섯 혈통의 탄생, 1906년의 거대 합병, 1949년 GHQ의 강제 분할, 그리고 후발 주자의 합류.
   선이 모이면 합병, 갈라지면 분할이다. 각 선 위에는 그 회사를 끌어올린 <b>기념비적 제품 출시</b>를, 맨 아래에는 오늘의 대표 제품과 <b>맛의 결</b>, 시장 점유율을 두었다.</p>
+  <dl class="ph-facts sec-facts">
+    <div><dt>6<small>혈통</small></dt><dd>기린 · 삿포로 · 에비스 · 아사히 · 산토리 · 오리온</dd></div>
+    <div><dt>1906<small>합병</small></dt><dd>삿포로·에비스·아사히가 <b>대일본맥주</b>로. 점유율 70%가 넘는 독점</dd></div>
+    <div><dt>1949<small>분할</small></dt><dd>GHQ 명령으로 삿포로와 아사히 <b>둘로</b> 갈라진다</dd></div>
+    <div><dt>156<small>년</small></dt><dd><b>기린</b>만 한 번도 합병·분할되지 않았다</dd></div>
+  </dl>
   <figure><div class="canvas">
 <svg viewBox="0 84 1340 2305" role="img" aria-label="일본 맥주 6개 회사 계보도. 기린은 1870년부터 끊기지 않는 독자 노선을 유지한다. 삿포로·에비스·아사히는 1906년 대일본맥주로 합병되어 회색 줄기가 되었다가 1949년 GHQ 명령으로 삿포로와 아사히 둘로 분할된다. 에비스는 1943년 상표가 소멸했다가 1971년 삿포로 산하로 부활한다. 산토리는 1963년, 오리온은 1957년에 합류한다. 오리온은 2019년 노무라홀딩스·칼라일 그룹에 매각되고 2025년 상장해 독립 법인으로 남는다. 여섯 계보는 각자의 대표 제품으로 이어진다.">
 
@@ -461,13 +489,14 @@
 <span style="color:var(--sapporo);font-weight:700">삿포로</span>·<span style="color:var(--yebisu);font-weight:700">에비스</span>·<span style="color:var(--asahi);font-weight:700">아사히</span> 세 선은
 1906년 <b>회색 줄기</b>로 합쳐진다 — 색이 사라지는 것은 독점 43년간 세 브랜드가 개별 회사로 존재하지 않았다는 사실의 표현이다.
 1949년 갈라질 때 색은 <b>둘만</b> 돌아오고, 에비스는 1943년에 이미 이름을 잃어 1971년에야 삿포로에서 가지로 뻗는다.
-<span style="color:var(--suntory);font-weight:700">산토리</span>의 점선 구간은 회사는 있었으나 맥주가 아니었음을,
+<span style="color:var(--suntory);font-weight:700">산토리</span>의 점선 구간은 회사는 있었으나 맥주가 아니었음을 뜻한다(맥주는 1963년부터 실선).
 여섯 계보는 합쳐지지 않고, 각자 오늘의 대표 제품으로 이어진다.
+각 선 위의 <b>제품 출시 표시</b>는 그 회사를 지금의 자리로 올려놓은 한 방이다 — 삿포로의 <b>흑라벨</b>(1977), 아사히의 <b>수퍼드라이</b>(1987), 기린의 <b>이치방시보리</b>(1990), 산토리의 <b>더 프리미엄 몰츠</b>(2003).
 </figcaption>
   </figure>
 </section>
 
-<div class="bridge">
+<div class="bridge" id="link1933">
   <div>
     <span class="t">두 계보를 잇는 선</span>
     <h2>1933년, 일본의 두 자본이<br>한반도에 세운 두 회사</h2>
@@ -497,11 +526,17 @@
   </div>
 </div>
 
-<section class="s-kr">
+<section class="s-kr" id="kr">
   <div class="mark"><span class="no">02</span><span class="tag">KOREA · 1933–2026</span></div>
   <h2>한국 맥주 90년 — 평행선과 엇갈린 교차</h2>
   <p class="lead">서로 다른 일본 자본에서 출발한 두 축은 90년간 한 번도 만나지 않는다.
   움직이는 것은 중간에 끼어든 제3의 선, <b>진로</b>뿐이다.</p>
+  <dl class="ph-facts sec-facts">
+    <div><dt>1933<small>설립</small></dt><dd>8월 <b>조선맥주</b>, 12월 <b>소화기린맥주</b>. 넉 달 차이로 태어난 두 축</dd></div>
+    <div><dt>1996<small>역전</small></dt><dd>하이트가 OB를 제치고 40년 만에 <b>1위</b>가 바뀐다</dd></div>
+    <div><dt>1999<small>교차</small></dt><dd><b>카스</b>는 진로쿠어스를 인수한 OB로 넘어간다</dd></div>
+    <div><dt>2005<small>교차</small></dt><dd>소주 본체 <b>진로</b>는 반대편 하이트로 넘어간다</dd></div>
+  </dl>
   <figure><div class="canvas">
 <svg viewBox="0 -46 1590 2332" role="img" aria-label="한국 맥주 계보도. 1933년 조선맥주와 소화기린맥주가 서로 다른 일본 자본으로 설립되고, 1948년 소화기린은 동양맥주로 바뀌며 상표 OB가 등장한 뒤 1995년 사명까지 OB맥주가 된다. 조선맥주는 1952년 크라운을 출시한다. 두 선은 90년간 만나지 않는다. 1992년 진로쿠어스가 세워져 1994년 카스를 내지만 1999년 카스는 OB로, 2005년 진로 자신은 하이트로 넘어가며 두 선이 교차한다. 롯데는 2014년 클라우드로 진입한다.">
 <defs>
@@ -706,9 +741,9 @@
   </figure>
 </section>
 <nav class="pager" aria-label="다른 페이지">
-  <a class="pg" href="jp-infographic.html"><span>낱장 · JAPAN</span><b>일본 계보도</b></a>
-  <a class="pg" href="kr-infographic.html"><span>낱장 · KOREA</span><b>한국 계보도</b></a>
+  <a class="pg" href="../world/index.html"><span>스타일 · 브랜드 · 대표 제품</span><b>맥주의 세계</b></a>
   <a class="pg" href="../origin/korea-import-beer.html"><span>2026.11 기준</span><b>수입맥주 원산지</b></a>
+  <a class="pg" href="../baijiu/index.html"><span>장향 → 청향 · 24종</span><b>백주 향형 스펙트럼</b></a>
 </nav>
 <footer class="sitefoot">
   <span><b>SK YOPPARATTE LAB</b> 제작 · 2026</span>
