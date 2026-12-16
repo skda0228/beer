@@ -51,7 +51,7 @@ STYLES = [
        origin='필스너를 더 가볍게, 더 많이 마시도록 다듬은 스타일. 세계에서 가장 많이 팔리는 맥주들이 여기 모여 있음. '
               '한국의 카스·테라, 일본의 아사히 수퍼드라이·기린 이치방도 이 갈래.',
        link=('genealogy/beer-genealogy.html', '한국·일본 라거의 계보는 계보도에서 →'),
-       brands=['heineken','carlsberg','budweiser','corona','stella','tsingtao','snow','asahi','singha','sanmiguel']),
+       brands=['heineken','carlsberg','budweiser','corona','stella','tsingtao','snow','asahi','cass','terra','kloud','singha','sanmiguel']),
   dict(id='amber', fam='lager', name='앰버 라거', en='Vienna Lager · Märzen', bjcp='6A · 7A', glass='mug',
        srm=(8,17), ibu=(18,30), abv=(4.7,6.3),
        taste='캐러멜과 토스트 같은 맥아 풍미, 호박색',
@@ -160,6 +160,18 @@ BRANDS = {
    owner='아사히 그룹', products=['Asahi Super Dry'],
    fact='단맛을 덜어낸 ‘가라쿠치(辛口)’로 드라이 맥주 붐을 일으켜 아사히가 기린을 앞지르는 계기.',
    link=('genealogy/beer-genealogy.html#jp','일본 계보도')),
+ 'cass': dict(ko='카스', orig='Cass', mono='CS', c='#1F57A8', year='1994', place='한국',
+   owner='OB맥주 · AB InBev (2014~)', products=['Cass Fresh','Cass Light'],
+   fact='1994년 진로쿠어스가 출시. 진로 부도 뒤 1999년 OB맥주로 이전. 2011년 말 OB맥주가 점유율 50%를 넘기며 15년 만에 1위 탈환. AB 인베브는 2009년 OB맥주를 KKR에 팔았다가 2014년 기업가치 58억 달러에 되사옴.',
+   link=('genealogy/beer-genealogy.html#kr','한국 계보도')),
+ 'terra': dict(ko='테라', orig='Terra', mono='Te', c='#2E7D4F', year='2019', place='한국',
+   owner='하이트진로', products=['Terra'],
+   fact='2019년 3월 21일 출시. 콘셉트는 ‘청정 라거’. 호주 골든트라이앵글 맥아 100%, 인공 탄산 대신 발효 중 생긴 ‘리얼 탄산’만 사용. 도수 4.6%.',
+   link=('genealogy/beer-genealogy.html#kr','한국 계보도')),
+ 'kloud': dict(ko='클라우드', orig='Kloud', mono='Kl', c='#A8842A', year='2014', place='한국 · 충주',
+   owner='롯데칠성음료', products=['Kloud','Kloud Crush'],
+   fact='2014년 4월 충주 공장에서 생산 시작. 발효 원액에 물을 섞지 않는 ‘오리지널 그래비티’ 공법으로 발효 때의 도수 5%를 그대로 유지. 2026년 5월 맛과 디자인 리뉴얼.',
+   link=('genealogy/beer-genealogy.html#kr','한국 계보도')),
  'singha': dict(ko='싱하', orig='Singha', mono='Si', c='#A8811C', year='1933', place='태국 · 방콕',
    owner='분럿 브루어리 (가족 기업)', products=['Singha','Leo'],
    fact='1933년 세워진 태국 최초의 양조장이 생산. 첫 병맥주는 1934년 출시.'),
@@ -263,6 +275,7 @@ GROUPS = [
   dict(rank=7, name='Asahi', ko='아사히', hl=65.0, c='#7D8B97', brands=['아사히 수퍼드라이','필스너 우르켈','페로니','코젤','그롤쉬']),
   dict(rank=13, name='Diageo', ko='디아지오', hl=22.95, c='#1A1A1A', brands=['기네스']),
   dict(rank=14, name='Kirin', ko='기린', hl=22.9, c='#1E8449', brands=['기린 이치방','산미겔 지분 48.3%']),
+  dict(rank=34, name='HiteJinro', ko='하이트진로', hl=5.4, c='#0F7A6E', brands=['테라','켈리','하이트']),
 ]
 
 SOURCES = [
@@ -279,6 +292,11 @@ SOURCES = [
   ('Guinness Brewery', 'https://en.wikipedia.org/wiki/Guinness_Brewery'),
   ('India pale ale', 'https://en.wikipedia.org/wiki/India_pale_ale'),
   ('BrewDog (틸레이 인수)', 'https://www.beveragedaily.com/Article/2026/03/02/tilray-brands-acquires-brewdog/'),
+  ('서울신문, 하이트·카스 점유율 경쟁(2014)', 'https://www.seoul.co.kr/news/2014/04/12/20140412014002'),
+  ('Beverage Industry, AB InBev의 OB맥주 재인수(2014)', 'https://www.bevindustry.com/articles/87113-anheuser-busch-inbev-to-re-acquire-oriental-brewery'),
+  ('뉴스토마토, 하이트진로 테라 출시(2019)', 'https://newstomato.com/ReadNews.aspx?no=881857'),
+  ('이투데이, 롯데 충주 공장과 클라우드(2014)', 'https://www.etoday.co.kr/news/view/896488'),
+  ('디지털데일리, 클라우드 리뉴얼(2026)', 'https://www.ddaily.co.kr/page/view/2026052020412693287'),
   ('Lambic', 'https://en.wikipedia.org/wiki/Lambic'),
   ('Reinheitsgebot', 'https://en.wikipedia.org/wiki/Reinheitsgebot'),
 ]
