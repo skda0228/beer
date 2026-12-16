@@ -286,7 +286,7 @@ def groups_chart():
     prev = 0
     for g in GROUPS:
         if g['rank'] - prev > 1 and prev:
-            out.append('<li class="gap">⋯ 8~12위 생략 ⋯</li>')
+            out.append(f'<li class="gap">⋯ {prev + 1}~{g["rank"] - 1}위 생략 ⋯</li>')
         prev = g['rank']
         w = 100 * g['hl'] / mx
         out.append(f'''<li style="--gc:{g['c']}"><span class="g-rank">{g['rank']}</span>
@@ -566,7 +566,7 @@ def page():
 <body id="top">
 <!-- 이 파일은 build.py가 만든다. 내용은 data.py에서 고친다. -->
 <div class="sitebar"><div class="sitebar-in">
-  <a class="sb-home" href="index.html"><i></i>SK YOPPARATTE LAB</a>
+  <a class="sb-home" href="https://skda0228.github.io/yoppalatte/"><i></i>SK YOPPALATTE LAB</a>
   <div class="sb-right"><nav class="sb-nav" aria-label="바로가기">{NAV}</nav>{CMP}</div>
 </div></div>
 <div class="wrap">
@@ -622,7 +622,7 @@ def page():
 
 <section class="sec" id="groups">
   <div class="sec-h"><span class="no">03</span><h2>누가 세계의 맥주를 만드나</h2></div>
-  <p class="sec-lead">2024년 생산량 기준 세계 맥주 그룹 순위(단위: 백만 헥토리터). 위의 브랜드 상당수가 몇몇 거대 그룹 안에 있음. 한국의 <b>오비맥주(카스)</b>도 2014년부터 AB 인베브 소속.</p>
+  <p class="sec-lead">2024년 생산량 기준 세계 맥주 그룹 순위(단위: 백만 헥토리터). 위의 브랜드 상당수가 몇몇 거대 그룹 안에 있음. 한국의 <b>오비맥주(카스)</b>도 2014년부터 AB 인베브 소속. 한국 회사로는 <b>하이트진로</b>가 34위.</p>
   <ol class="groups">
 {groups_chart()}
   </ol>
@@ -631,7 +631,7 @@ def page():
 
 <section class="sec" id="kj">
   <div class="sec-h"><span class="no">04</span><h2>한국·일본 맥주는 계보도에서</h2></div>
-  <p class="sec-lead">한국과 일본의 대표 맥주는 대부분 <a href="#palelager">페일 라거</a>. 두 나라의 회사가 어떻게 갈라지고 합쳐졌는지는 계보도에 따로 정리.</p>
+  <p class="sec-lead">한국과 일본의 대표 맥주는 대부분 <a href="#palelager">페일 라거</a>. 한국 3사의 카스·테라·클라우드도 페일 라거 카드에 수록. 두 나라의 회사가 어떻게 갈라지고 합쳐졌는지는 계보도에 따로 정리.</p>
   <div class="kj">
     <a class="kjc" href="genealogy/beer-genealogy.html#jp"><span class="k">JAPAN · 150년</span><h3>일본 맥주 계보</h3>
       <p>기린·삿포로·아사히·산토리·오리온. 1870년 요코하마의 스프링 밸리 브루어리부터 오늘의 4강 체제까지.</p>{jp}<span class="go">일본 계보도 보기 →</span></a>
@@ -660,7 +660,7 @@ def page():
 </nav>
 
 <footer class="sitefoot">
-  <span><b>SK YOPPARATTE LAB</b> 제작 · 2026.12.11 작성</span>
+  <span><b>SK YOPPALATTE LAB</b> 제작 · 2026.12.11 작성</span>
   <span>잔 그림과 왕관 배지는 직접 그린 그래픽이며, 각 회사의 로고가 아님.</span>
 </footer>
 </div>
