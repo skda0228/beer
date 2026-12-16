@@ -575,13 +575,13 @@ def page():
   <div>
     <p class="ph-kicker">주류학개론 · 맥주 · 2026.12 기준</p>
     <h1>한 잔으로 읽는<br><em>맥주의 세계</em></h1>
-    <p class="sub">맥주는 효모가 어디서, 몇 도에서 일하느냐로 <b>라거</b>·<b>에일</b>·<b>자연발효</b> 세 갈래로 나뉜다.
-    갈래 아래 <b>{len(STYLES)}개 대표 스타일</b>을 색·쓴맛·도수로 보여주고, 스타일마다 세계의 주요 브랜드 <b>{n_brands}곳</b>과 대표 제품, 그리고 알고 마시면 더 재미있는 이야기를 붙였다.</p>
+    <p class="sub">맥주는 효모가 어디서, 몇 도에서 일하느냐로 <b>라거</b>·<b>에일</b>·<b>자연발효</b> 세 갈래로 나뉨.
+    갈래 아래 <b>{len(STYLES)}개 대표 스타일</b>을 색·쓴맛·도수로 보여주고, 스타일마다 세계의 주요 브랜드 <b>{n_brands}곳</b>과 대표 제품, 그리고 알고 마시면 더 재미있는 이야기를 붙임.</p>
   </div>
   <dl class="ph-facts">
-    <div><dt>1516<small>년</small></dt><dd><b>바이에른 순수령.</b> 보리·홉·물만 허용했다. 효모는 정체를 몰라 빠졌다.</dd></div>
-    <div><dt>1842<small>년</small></dt><dd><b>첫 황금빛 라거.</b> 체코 플젠의 필스너가 세계 맥주의 표준이 됐다.</dd></div>
-    <div><dt>1883<small>년</small></dt><dd><b>순수 효모 배양.</b> 칼스버그 연구소가 길러내 무상으로 나눴다.</dd></div>
+    <div><dt>1516<small>년</small></dt><dd><b>바이에른 순수령.</b> 보리·홉·물만 허용. 효모는 정체를 몰라 제외.</dd></div>
+    <div><dt>1842<small>년</small></dt><dd><b>첫 황금빛 라거.</b> 체코 플젠의 필스너가 세계 맥주의 표준이 됨.</dd></div>
+    <div><dt>1883<small>년</small></dt><dd><b>순수 효모 배양.</b> 칼스버그 연구소가 길러내 무상으로 공유.</dd></div>
     <div><dt>8<small>곳</small></dt><dd><b>트라피스트 인증 양조 수도원.</b> 벨기에 5곳과 네덜란드·이탈리아·영국.</dd></div>
   </dl>
 </header>
@@ -595,13 +595,13 @@ def page():
 <nav class="toc" aria-label="이 페이지의 차례">{toc}</nav>
 
 <section class="sec" id="families">
-  <div class="sec-h"><span class="no">01</span><h2>큰 갈래: 효모가 정한다</h2></div>
-  <p class="sec-lead">맥주의 재료는 네 가지다. 그중 <b>효모</b>가 어떤 종류인지, 몇 도에서 발효하는지에 따라 맛의 방향이 크게 갈린다.</p>
+  <div class="sec-h"><span class="no">01</span><h2>큰 갈래: 효모가 결정</h2></div>
+  <p class="sec-lead">맥주의 재료는 네 가지. 그중 <b>효모</b>가 어떤 종류인지, 몇 도에서 발효하는지에 따라 맛의 방향이 크게 갈림.</p>
   <div class="ingr">
-    <div><em>MALT</em><b>맥아</b><span>싹 틔워 말린 보리·밀. 몸과 단맛, 그리고 색을 만든다. 볶을수록 짙어진다.</span></div>
-    <div><em>HOP</em><b>홉</b><span>쓴맛과 꽃·시트러스 향을 더하고, 맥주를 오래 가게 한다.</span></div>
-    <div><em>YEAST</em><b>효모</b><span>당을 알코올과 탄산으로 바꾼다. 종류에 따라 갈래가 나뉜다.</span></div>
-    <div><em>WATER</em><b>물</b><span>90% 이상. 플젠의 단물과 버턴의 센물이 각 지역 맥주의 성격을 만들었다.</span></div>
+    <div><em>MALT</em><b>맥아</b><span>싹 틔워 말린 보리·밀. 몸과 단맛, 그리고 색을 만듦. 볶을수록 짙어짐.</span></div>
+    <div><em>HOP</em><b>홉</b><span>쓴맛과 꽃·시트러스 향을 더하고, 맥주를 오래 가게 함.</span></div>
+    <div><em>YEAST</em><b>효모</b><span>당을 알코올과 탄산으로 전환. 종류에 따라 갈래가 나뉨.</span></div>
+    <div><em>WATER</em><b>물</b><span>90% 이상. 플젠의 단물과 버턴의 센물이 각 지역 맥주의 성격을 좌우.</span></div>
   </div>
   <div class="fcards">
 {family_cards()}
@@ -610,9 +610,9 @@ def page():
 
 <section class="sec" id="map">
   <div class="sec-h"><span class="no">02</span><h2>스타일 지도: 색과 쓴맛</h2></div>
-  <p class="sec-lead">오른쪽으로 갈수록 어둡고, 위로 갈수록 쓰다. 점은 각 스타일의 대표적인 위치이고, 가는 선은 BJCP 2021 가이드라인이 정한 범위다. 점을 누르면 설명으로 이동한다.</p>
+  <p class="sec-lead">오른쪽으로 갈수록 어둡고, 위로 갈수록 쓴맛 강함. 점은 각 스타일의 대표적인 위치이고, 가는 선은 BJCP 2021 가이드라인이 정한 범위. 점을 누르면 설명으로 이동.</p>
   <div class="mapbox">
-    <p class="map-hint">← 지도를 옆으로 밀어서 보세요 →</p>
+    <p class="map-hint">← 지도를 옆으로 밀어서 보기 →</p>
     {style_map()}
     <div class="legend"><span><i style="--c:var(--lager)"></i>라거</span><span><i style="--c:var(--ale)"></i>에일</span><span><i style="--c:var(--wild)"></i>자연발효</span><span><i class="ln"></i>BJCP 범위</span><span>점 안의 색은 그 스타일의 대표 맥주 색</span></div>
   </div>
@@ -622,35 +622,35 @@ def page():
 
 <section class="sec" id="groups">
   <div class="sec-h"><span class="no">03</span><h2>누가 세계의 맥주를 만드나</h2></div>
-  <p class="sec-lead">2024년 생산량 기준 세계 맥주 그룹 순위(단위: 백만 헥토리터). 위의 브랜드 상당수가 몇몇 거대 그룹 안에 있다. 한국의 <b>오비맥주(카스)</b>도 2014년부터 AB 인베브 소속이다.</p>
+  <p class="sec-lead">2024년 생산량 기준 세계 맥주 그룹 순위(단위: 백만 헥토리터). 위의 브랜드 상당수가 몇몇 거대 그룹 안에 있음. 한국의 <b>오비맥주(카스)</b>도 2014년부터 AB 인베브 소속.</p>
   <ol class="groups">
 {groups_chart()}
   </ol>
-  <p class="note">자료: BarthHaas 보고서(2024년 생산량). *코로나의 미국 판권은 컨스텔레이션 브랜즈가 갖고 있다. 1억 헥토리터는 500ml 캔 약 200억 개.</p>
+  <p class="note">자료: BarthHaas 보고서(2024년 생산량). *코로나의 미국 판권은 컨스텔레이션 브랜즈가 보유. 1억 헥토리터는 500ml 캔 약 200억 개.</p>
 </section>
 
 <section class="sec" id="kj">
   <div class="sec-h"><span class="no">04</span><h2>한국·일본 맥주는 계보도에서</h2></div>
-  <p class="sec-lead">한국과 일본의 대표 맥주는 대부분 <a href="#palelager">페일 라거</a>다. 두 나라의 회사가 어떻게 갈라지고 합쳐졌는지는 계보도에 따로 정리해 두었다.</p>
+  <p class="sec-lead">한국과 일본의 대표 맥주는 대부분 <a href="#palelager">페일 라거</a>. 두 나라의 회사가 어떻게 갈라지고 합쳐졌는지는 계보도에 따로 정리.</p>
   <div class="kj">
     <a class="kjc" href="genealogy/beer-genealogy.html#jp"><span class="k">JAPAN · 150년</span><h3>일본 맥주 계보</h3>
       <p>기린·삿포로·아사히·산토리·오리온. 1870년 요코하마의 스프링 밸리 브루어리부터 오늘의 4강 체제까지.</p>{jp}<span class="go">일본 계보도 보기 →</span></a>
     <a class="kjc" href="genealogy/beer-genealogy.html#kr"><span class="k">KOREA · 90년</span><h3>한국 맥주 계보</h3>
       <p>1933년 일본의 두 맥주 자본이 세운 조선맥주(오늘의 하이트진로)와 소화기린맥주(오늘의 OB맥주), 그리고 롯데.</p>{kr}<span class="go">한국 계보도 보기 →</span></a>
     <a class="kjc" href="origin/korea-import-beer.html"><span class="k">IMPORT</span><h3>수입맥주 원산지</h3>
-      <p>매대의 수입맥주가 실제로 어느 나라 공장에서 만들어지는지 브랜드별로 따져 봤다.</p><span class="go">수입맥주 원산지 보기 →</span></a>
+      <p>매대의 수입맥주가 실제로 어느 나라 공장에서 만들어지는지 브랜드별로 따져 봄.</p><span class="go">수입맥주 원산지 보기 →</span></a>
   </div>
-  <p class="note">점유율 막대는 계보도 페이지에 적힌 수치를 그대로 옮겼다.</p>
+  <p class="note">점유율 막대는 계보도 페이지에 적힌 수치를 그대로 옮김.</p>
 </section>
 
 <section class="sec" id="guide">
   <div class="sec-h"><span class="no">05</span><h2>숫자 읽는 법</h2></div>
   <div class="guide">
-    <div><b>SRM · 색</b><p>맥주 색을 재는 미국식 단위. 2~4는 밝은 금빛, 10 안팎은 호박색, 30을 넘으면 검은색이다.</p></div>
-    <div><b>IBU · 쓴맛</b><p>홉에서 나온 쓴맛 성분의 양. 대중 라거는 10~20, IPA는 40~70. 단맛이 많으면 같은 숫자도 덜 쓰게 느껴진다.</p></div>
-    <div><b>ABV · 도수</b><p>알코올 부피 비율. 대부분 4~6%, 벨기에 수도원 에일과 도펠복은 7~12%까지 올라간다.</p></div>
+    <div><b>SRM · 색</b><p>맥주 색을 재는 미국식 단위. 2~4는 밝은 금빛, 10 안팎은 호박색, 30을 넘으면 검은색.</p></div>
+    <div><b>IBU · 쓴맛</b><p>홉에서 나온 쓴맛 성분의 양. 대중 라거는 10~20, IPA는 40~70. 단맛이 많으면 같은 숫자도 덜 쓰게 느껴짐.</p></div>
+    <div><b>ABV · 도수</b><p>알코올 부피 비율. 대부분 4~6%, 벨기에 수도원 에일과 도펠복은 7~12%까지 올라감.</p></div>
   </div>
-  <p class="note">스타일 수치는 BJCP 2021 가이드라인의 범위를 옮겼고, 여러 하위 스타일을 묶은 경우 범위를 합쳤다. 브랜드 정보는 2026년 12월 기준이며, 창업 연도는 회사가 내세우는 연도를 따르되 논란이 있는 것은 본문에 적었다.</p>
+  <p class="note">스타일 수치는 BJCP 2021 가이드라인의 범위를 옮겼고, 여러 하위 스타일을 묶은 경우 범위를 합침. 브랜드 정보는 2026년 12월 기준이며, 창업 연도는 회사가 내세우는 연도를 따르되 논란이 있는 것은 본문에 표기.</p>
   <ol class="src">{sources()}</ol>
 </section>
 
@@ -661,7 +661,7 @@ def page():
 
 <footer class="sitefoot">
   <span><b>SK YOPPARATTE LAB</b> 제작 · 2026.12.11 작성</span>
-  <span>잔 그림과 왕관 배지는 직접 그린 그래픽이며, 각 회사의 로고가 아니다.</span>
+  <span>잔 그림과 왕관 배지는 직접 그린 그래픽이며, 각 회사의 로고가 아님.</span>
 </footer>
 </div>
 </body>
