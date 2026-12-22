@@ -1,5 +1,9 @@
 # 맥주의 세계
 
+> **2026-12-22 욧빠라테로 통합.** 맥주의 세계, 한일 맥주 계보도, 수입맥주 원산지는 저장소 [`yoppalatte`](https://github.com/skda0228/yoppalatte)의 `beer/`로 이동.
+> 이 저장소의 `index.html`, `genealogy/beer-genealogy.html`, `origin/korea-import-beer.html`은 예전 주소를 새 페이지로 넘겨 주는 안내 파일. 옮기기 전 내용은 커밋 `8ef4f03`에 보존.
+> `python3 world/build.py`를 실행하면 안내 파일이 예전 페이지로 덮이므로 실행하지 않음. 내용은 `yoppalatte`에서 수정.
+
 첫 화면이자 중심은 **맥주의 세계**다. 라거·에일·자연발효 세 갈래와 14개 스타일, 세계 브랜드 41곳을 보여 주고,
 나머지 페이지는 모두 여기서 연결된다. 오른쪽 위 **한일 맥주 비교** 버튼은 한일 맥주 계보도로 간다.
 
